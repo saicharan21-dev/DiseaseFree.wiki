@@ -1,1 +1,1 @@
-We will email/password and google login
+We will use email/password and google login
